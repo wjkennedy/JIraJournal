@@ -1,0 +1,622 @@
+{
+  "project": {
+    "name": "Jira Journal",
+    "working_title": "Issue No. 01 - The Calm Work Issue",
+    "format": "editorial magazine concept",
+    "purpose": "A Magnolia Journal-inspired issue concept that reframes Jira as a calmer, more intentional, human-centered place for teams to work.",
+    "primary_use": "Content springboard for editorial development, brand voice alignment, design exploration, and future issue planning.",
+    "status": "concept seed"
+  },
+  "core_concept": {
+    "one_line": "A soft, reflective, practical magazine issue about making Jira feel more like a well-kept home for work and less like a cluttered system of record.",
+    "editorial_thesis": "Jira does not need to be loud, overbuilt, or emotionally expensive. It can be calm, useful, readable, and aligned to the lived rhythm of a team.",
+    "reader_promise": "This issue will help readers imagine and build a version of Jira that supports clarity, trust, and better work habits.",
+    "positioning": {
+      "not_this": [
+        "vendor documentation",
+        "platform worship",
+        "admin-heavy configuration guidance",
+        "feature-chasing",
+        "dry governance speak",
+        "process theater"
+      ],
+      "more_like_this": [
+        "seasonal journal",
+        "reflective editorial",
+        "practical field guide",
+        "tasteful operating manual",
+        "human-centered work magazine",
+        "quietly aspirational systems design"
+      ]
+    }
+  },
+  "audience": {
+    "primary": [
+      "Jira administrators who want a more humane instance",
+      "product and engineering leaders",
+      "operations-minded team leads",
+      "delivery managers",
+      "service management leaders",
+      "consultants guiding workflow simplification"
+    ],
+    "secondary": [
+      "executives who need a clearer leadership view",
+      "teams overwhelmed by process sprawl",
+      "organizations preparing to simplify or scale Jira"
+    ],
+    "reader_state_of_mind": [
+      "tired of clutter",
+      "skeptical of over-customization",
+      "looking for clarity",
+      "wanting better rituals, not more noise",
+      "open to simplification if it feels grounded and practical"
+    ]
+  },
+  "editorial_voice": {
+    "tone_attributes": [
+      "calm",
+      "warm",
+      "reflective",
+      "practical",
+      "clear-eyed",
+      "tasteful",
+      "encouraging",
+      "restrained",
+      "confident",
+      "human"
+    ],
+    "voice_rules": [
+      "Write with quiet authority, not hype.",
+      "Favor gentle clarity over technical density.",
+      "Treat Jira as a place people inhabit, not merely a tool they configure.",
+      "Use domestic, seasonal, spatial, and ritual language where helpful.",
+      "Avoid sarcasm, snark, and jargon-heavy platform speak.",
+      "Prefer insight and taste over maximal comprehensiveness.",
+      "Keep the language readable, polished, and emotionally literate."
+    ],
+    "forbidden_tones": [
+      "sales brochure",
+      "technical manual",
+      "aggressive thought leadership",
+      "framework maximalism",
+      "app marketplace pitch",
+      "buzzword stacking"
+    ],
+    "sample_phrases": [
+      "a calmer board",
+      "the kindness of done",
+      "a home for work",
+      "small edits that change how a system feels",
+      "the weekly reset",
+      "what to keep, what to let go",
+      "a backlog that can breathe",
+      "enough process"
+    ]
+  },
+  "visual_visionboard": {
+    "overall_mood": [
+      "sunlit workspace",
+      "quiet order",
+      "soft editorial layout",
+      "seasonal domestic calm translated into digital work",
+      "deliberate simplicity",
+      "beautiful but useful"
+    ],
+    "color_palette": {
+      "base": [
+        "soft cream",
+        "warm white",
+        "stone",
+        "muted sage",
+        "dusty blue-gray",
+        "charcoal ink"
+      ],
+      "accents": [
+        "faded terracotta",
+        "aged brass",
+        "mist green",
+        "soft slate"
+      ],
+      "avoid": [
+        "neon tech gradients",
+        "harsh enterprise blues everywhere",
+        "over-saturated UI colors",
+        "high-contrast visual noise"
+      ]
+    },
+    "materials_and_textures": [
+      "matte paper",
+      "linen",
+      "wood grain",
+      "ceramic mug",
+      "notebook paper",
+      "soft shadow",
+      "natural daylight",
+      "subtle desk objects"
+    ],
+    "layout_motifs": [
+      "full-bleed opener pages",
+      "generous margins",
+      "paired pull quotes",
+      "quiet sidebars",
+      "simple diagrams",
+      "captioned checklists",
+      "editorial section dividers",
+      "annotated screenshots treated like still lifes"
+    ],
+    "photography_direction": [
+      "workspace vignettes",
+      "hands, notebooks, coffee, desk corners",
+      "screens shown tastefully and sparingly",
+      "boards and dashboards framed as composed objects",
+      "small team moments rather than busy office scenes"
+    ],
+    "illustration_direction": [
+      "minimal line drawings",
+      "soft schematic diagrams",
+      "gentle editorial iconography",
+      "hand-touched process sketches",
+      "visual metaphors for rooms, flow, storage, pruning, and reset"
+    ],
+    "jira_translation_devices": [
+      "board as room",
+      "backlog as pantry or attic contrast",
+      "workflow as path through a home",
+      "dashboard as window",
+      "intake as front door",
+      "cleanup as seasonal reset"
+    ]
+  },
+  "issue_identity": {
+    "issue_number": "01",
+    "issue_theme": "The Calm Work Issue",
+    "seasonal_feel": "spring reset energy with year-round usefulness",
+    "cover_direction": {
+      "headline_stack": [
+        "The art of a simpler backlog",
+        "A home for your team’s work",
+        "Small rituals that make Jira feel human",
+        "Before you add a field, ask this",
+        "The weekly reset",
+        "What healthy process really looks like"
+      ],
+      "cover_image_seed": "A soft, sunlit desk scene with a notebook, coffee, and an elegant simplified planning board visible in the environment, suggesting calm, order, and quiet competence."
+    },
+    "keywords": [
+      "calm",
+      "intentional",
+      "simplify",
+      "ritual",
+      "clarity",
+      "human systems",
+      "workflow taste",
+      "gentle operations",
+      "practical beauty",
+      "editorial Jira"
+    ]
+  },
+  "table_of_contents": [
+    {
+      "section_id": "foundations",
+      "title": "Foundations",
+      "purpose": "Establish the worldview that Jira should feel clear, intentional, and inhabitable.",
+      "articles": [
+        {
+          "slug": "why-every-team-needs-a-front-door",
+          "title": "Why Every Team Needs a Front Door",
+          "seed": "Use the metaphor of entryways and threshold design to discuss intake, request hygiene, and the first experience people have when bringing work into Jira.",
+          "content_angles": [
+            "How requests enter the system shapes the quality of everything downstream.",
+            "A good intake experience is welcoming, not interrogative.",
+            "Most teams ask for too much too soon."
+          ],
+          "editorial_notes": [
+            "Blend emotional truth with practical examples.",
+            "Useful for service management, product intake, and cross-functional work."
+          ]
+        },
+        {
+          "slug": "the-case-for-less",
+          "title": "The Case for Less",
+          "seed": "A reflective editorial on subtraction, restraint, and the hidden cost of over-configuration in Jira.",
+          "content_angles": [
+            "Complexity often starts as care and ends as friction.",
+            "Every field, status, and rule carries emotional and cognitive weight.",
+            "Less can be more mature, not less capable."
+          ],
+          "editorial_notes": [
+            "This is a thesis piece for the entire issue.",
+            "Should feel persuasive, graceful, and quietly corrective."
+          ]
+        },
+        {
+          "slug": "what-makes-a-board-feel-calm",
+          "title": "What Makes a Board Feel Calm",
+          "seed": "Explain why some boards feel readable and trustworthy while others radiate noise, ambiguity, and inherited compromise.",
+          "content_angles": [
+            "Readable flow over status proliferation",
+            "Meaningful columns and fewer swimlanes",
+            "The board as shared emotional weather report"
+          ],
+          "editorial_notes": [
+            "Could include a visual checklist or board makeover sidebar."
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "rituals",
+      "title": "Rituals",
+      "purpose": "Ground Jira in repeatable habits and humane operating rhythms instead of static configuration.",
+      "articles": [
+        {
+          "slug": "the-weekly-reset",
+          "title": "The Weekly Reset",
+          "seed": "A recurring housekeeping ritual for keeping Jira from becoming stale, overloaded, and emotionally expensive.",
+          "content_angles": [
+            "20-minute reset ritual",
+            "What to close, rewrite, reassign, or archive",
+            "Operational hygiene without perfectionism"
+          ],
+          "editorial_notes": [
+            "Should feel like a lifestyle ritual translated into work management."
+          ]
+        },
+        {
+          "slug": "monday-planning-without-the-panic",
+          "title": "Monday Planning, Without the Panic",
+          "seed": "A gentle but disciplined take on weekly planning rituals that reduce meeting stress and improve clarity.",
+          "content_angles": [
+            "Prepare before the meeting",
+            "Clarify the week’s true priorities",
+            "Use Jira to support decisions, not host live sorting"
+          ],
+          "editorial_notes": [
+            "Make this feel like arranging a room before guests arrive."
+          ]
+        },
+        {
+          "slug": "friday-closeout-and-the-kindness-of-done",
+          "title": "Friday Closeout and the Kindness of Done",
+          "seed": "An editorial on closure, note-taking, finishing well, and making Monday easier for future-you and the team.",
+          "content_angles": [
+            "Closing loops",
+            "Marking reality honestly",
+            "Leaving helpful context behind"
+          ],
+          "editorial_notes": [
+            "Lean into the emotional relief of completion."
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "rooms_of_the_house",
+      "title": "Rooms of the House",
+      "purpose": "Translate key Jira spaces into lived environments with distinct purpose and feel.",
+      "articles": [
+        {
+          "slug": "the-team-board",
+          "title": "The Team Board",
+          "seed": "What a team board should and should not hold, and how to make it feel like a clear shared workspace.",
+          "content_angles": [
+            "Flow and visibility",
+            "Boundaries and readability",
+            "The board as a daily room, not an archive"
+          ]
+        },
+        {
+          "slug": "the-backlog",
+          "title": "The Backlog",
+          "seed": "Contrast the backlog as pantry versus attic. Focus on curation, recency, legibility, and what belongs there.",
+          "content_angles": [
+            "Not every idea deserves permanent residence",
+            "Archive generously",
+            "Make near-term work visible and understandable"
+          ]
+        },
+        {
+          "slug": "the-intake-queue",
+          "title": "The Intake Queue",
+          "seed": "Explore the intake queue as a front door, focusing on first impressions, request quality, and good boundaries.",
+          "content_angles": [
+            "Ask only for what matters",
+            "Separate request types thoughtfully",
+            "Design for routing and clarity"
+          ]
+        },
+        {
+          "slug": "the-leadership-view",
+          "title": "The Leadership View",
+          "seed": "A piece on executive dashboards and portfolio reporting that values signal, trust, and restraint over decorative complexity.",
+          "content_angles": [
+            "What leaders actually need to know",
+            "The danger of vanity reporting",
+            "Dashboards as windows, not wallpaper"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "practical_life",
+      "title": "Practical Life",
+      "purpose": "Deliver grounded advice in a lighter, utility-oriented mode.",
+      "articles": [
+        {
+          "slug": "five-fields-most-teams-dont-need",
+          "title": "Five Fields Most Teams Don’t Need",
+          "seed": "A practical decluttering piece about low-value metadata and the burden of unnecessary fields.",
+          "content_angles": [
+            "Each field should earn its keep",
+            "Fields as routing, reporting, or automation support",
+            "Decorative metadata is still a cost"
+          ],
+          "format_notes": [
+            "List format",
+            "Callout boxes",
+            "Examples of useful alternatives"
+          ]
+        },
+        {
+          "slug": "a-gentle-guide-to-workflow-states",
+          "title": "A Gentle Guide to Workflow States",
+          "seed": "A thoughtful explanation of when workflow states matter and when they are just frozen exceptions.",
+          "content_angles": [
+            "States should communicate a meaningful change",
+            "Exceptions are not architecture",
+            "Simple workflows can still be mature"
+          ]
+        },
+        {
+          "slug": "naming-things-so-people-can-find-them-again",
+          "title": "Naming Things So People Can Find Them Again",
+          "seed": "A utility piece on naming conventions for projects, filters, dashboards, boards, and issue titles.",
+          "content_angles": [
+            "Human readability over internal cleverness",
+            "Consistency that supports retrieval",
+            "Naming as quiet infrastructure"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "stories",
+      "title": "Stories",
+      "purpose": "Show transformation through narrative rather than only advice.",
+      "articles": [
+        {
+          "slug": "a-product-team-learns-to-breathe",
+          "title": "A Product Team Learns to Breathe",
+          "seed": "A narrative case study about reducing board and workflow complexity until planning and delivery feel lighter and more trustworthy.",
+          "content_angles": [
+            "Twelve statuses to six",
+            "Board cleanup",
+            "Shorter meetings and clearer ownership"
+          ]
+        },
+        {
+          "slug": "the-service-desk-that-stopped-shouting",
+          "title": "The Service Desk That Stopped Shouting",
+          "seed": "A case story about using cleaner intake, triage discipline, and better request separation to make service work calmer.",
+          "content_angles": [
+            "Reducing chaos at the front door",
+            "Classifying request types better",
+            "Making work visible without making everyone reactive"
+          ]
+        },
+        {
+          "slug": "a-portfolio-view-with-fewer-lies",
+          "title": "A Portfolio View With Fewer Lies",
+          "seed": "A reflective piece on portfolio and leadership reporting that tells the truth more simply and avoids false precision.",
+          "content_angles": [
+            "The cost of overconfident dashboards",
+            "Signal over performance theater",
+            "Making uncertainty visible without drama"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "seasonal",
+      "title": "Seasonal",
+      "purpose": "Tie Jira stewardship to cycles of pruning, keeping, reviewing, and renewing.",
+      "articles": [
+        {
+          "slug": "spring-cleaning-for-your-jira-instance",
+          "title": "Spring Cleaning for Your Jira Instance",
+          "seed": "A practical seasonal maintenance guide covering old boards, stale fields, broken filters, dormant projects, and legacy workflows.",
+          "content_angles": [
+            "Open the windows",
+            "Archive what no longer serves",
+            "Keep what supports recurring decisions"
+          ]
+        },
+        {
+          "slug": "what-to-archive-what-to-keep-what-to-let-go",
+          "title": "What to Archive, What to Keep, What to Let Go",
+          "seed": "A reflective closer about stewardship, simplification, and letting Jira reflect current reality rather than institutional sediment.",
+          "content_angles": [
+            "Not all history must stay active",
+            "A living system needs editing",
+            "Clarity is a form of care"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorial_devices": {
+    "recurring_departments": [
+      {
+        "name": "The Workbench",
+        "purpose": "Practical setup guidance framed with taste and restraint."
+      },
+      {
+        "name": "The Reset",
+        "purpose": "Cleanup, simplification, decluttering, and re-grounding."
+      },
+      {
+        "name": "Field Notes",
+        "purpose": "Short observations from real team behavior and system habits."
+      },
+      {
+        "name": "Patterns That Hold",
+        "purpose": "Durable structures and habits that work across teams."
+      },
+      {
+        "name": "Quiet Fixes",
+        "purpose": "Small changes that improve feel and function."
+      },
+      {
+        "name": "The Edit",
+        "purpose": "What to remove, merge, archive, or stop doing."
+      }
+    ],
+    "storytelling_formats": [
+      "letter from the editor",
+      "feature essay",
+      "how-to with emotional framing",
+      "case study narrative",
+      "sidebar checklist",
+      "pull quote spread",
+      "before-and-after interpretation",
+      "seasonal guide",
+      "annotated screenshot",
+      "short field note column"
+    ],
+    "quote_styles": [
+      "gentle declarative insight",
+      "calm operational wisdom",
+      "taste-oriented judgment",
+      "small truths about how systems feel"
+    ]
+  },
+  "content_seeds": {
+    "metaphor_bank": [
+      "backlog as pantry, not attic",
+      "intake as front door",
+      "dashboard as window",
+      "workflow as path",
+      "cleanup as seasonal reset",
+      "done as a courtesy",
+      "board as shared room",
+      "fields as objects that must earn their place",
+      "automation as quiet help, not performance",
+      "leadership reporting as a view, not a stage set"
+    ],
+    "headline_bank": [
+      "A Home for Work",
+      "The Art of a Simpler Backlog",
+      "When a Workflow Carries Too Much",
+      "Before You Add a Field, Ask This",
+      "The Kindness of Done",
+      "The Board That Finally Made Sense",
+      "A Softer Way to See the Week",
+      "What Healthy Process Really Looks Like",
+      "A Place for Work to Land",
+      "Why Some Dashboards Feel Like Noise",
+      "Less Admin, More Rhythm",
+      "How to Make Jira Feel Human Again"
+    ],
+    "pull_quote_bank": [
+      "A calm system does not hold everything. It holds what matters next.",
+      "Done is not just a status. It is a courtesy.",
+      "Every field asks for attention. Not every field deserves it.",
+      "The board should reflect the life of the team, not the history of every compromise.",
+      "Clarity is a form of care.",
+      "A living system needs editing.",
+      "The best workflows do not explain everything. They reveal what matters now."
+    ],
+    "sidebar_ideas": [
+      "A 20-minute weekly reset checklist",
+      "Five signs your board is carrying old decisions",
+      "Questions to ask before adding a workflow state",
+      "A naming checklist for boards, dashboards, and filters",
+      "What leaders actually need from a dashboard",
+      "What to archive first when an instance feels heavy",
+      "A starter intake form with only essential questions"
+    ],
+    "photo_scene_seeds": [
+      "Sunlit desk with notebook and quietly elegant sprint planning notes",
+      "Coffee cup beside a printed board layout marked with edits in pencil",
+      "Close shot of hands sorting sticky notes that echo Jira states",
+      "A laptop showing a clean board framed like a lifestyle interior shot",
+      "Soft-focus workspace with a weekly reset checklist beside a keyboard"
+    ],
+    "illustration_seeds": [
+      "A house floor plan reimagined as a Jira system map",
+      "A pantry shelf visual explaining backlog curation",
+      "A front door cutaway representing intake design",
+      "A window scene representing executive dashboard views",
+      "A garden pruning metaphor for workflow and field cleanup"
+    ]
+  },
+  "brand_translation_for_writer": {
+    "what_to_preserve_from_inspiration": [
+      "seasonal softness",
+      "editorial warmth",
+      "domestic and spatial metaphors",
+      "practical utility wrapped in beauty",
+      "reflective but grounded copy",
+      "aspirational calm"
+    ],
+    "what_to_translate_for_jira": [
+      "homekeeping becomes system stewardship",
+      "seasonal reset becomes instance cleanup",
+      "rooms become boards, backlogs, dashboards, and intake paths",
+      "recipes become rituals and operating patterns",
+      "decorating becomes configuring with taste",
+      "decluttering becomes field, workflow, and view reduction"
+    ],
+    "what_to_avoid_for_jira_version": [
+      "parody that feels too cute",
+      "overcommitting to farmhouse references",
+      "turning enterprise work into kitsch",
+      "losing practical credibility",
+      "sounding like an imitation instead of an original editorial property"
+    ]
+  },
+  "writer_brief": {
+    "assignment_summary": "Write a concept issue of an editorial magazine about Jira that feels calm, reflective, and useful. The tone should be warm and composed, with strong taste and operational credibility. The writing should make readers feel that simplifying Jira is not merely a technical act but a cultural and emotional improvement to how teams work.",
+    "desired_outcomes": [
+      "Readers reimagine Jira as a place that can feel good to use.",
+      "Readers gain practical ideas for simplification and ritual design.",
+      "Readers trust the editorial judgment behind what should stay, change, or go.",
+      "Readers feel both inspired and equipped."
+    ],
+    "writing_priorities": [
+      "emotional truth",
+      "clear practical application",
+      "restraint",
+      "readability",
+      "taste",
+      "soft confidence"
+    ],
+    "content_balance": {
+      "reflection": 0.4,
+      "practical_guidance": 0.4,
+      "narrative_casework": 0.2
+    }
+  },
+  "future_issue_seeds": [
+    {
+      "issue_theme": "The Rhythm Issue",
+      "concept": "Planning cycles, handoffs, standups, reviews, and how Jira can support a more natural cadence of work."
+    },
+    {
+      "issue_theme": "The Home Team Issue",
+      "concept": "Team norms, trust, visibility, and how a shared system can support healthier collaboration."
+    },
+    {
+      "issue_theme": "The Edit Issue",
+      "concept": "Subtraction, consolidation, cleanup, and pruning legacy Jira complexity."
+    },
+    {
+      "issue_theme": "The Leadership Window Issue",
+      "concept": "Dashboards, portfolio views, executive storytelling, and reporting with honesty and clarity."
+    },
+    {
+      "issue_theme": "The Service Issue",
+      "concept": "Intake, triage, response, and making service work feel orderly instead of frantic."
+    }
+  ]
+}
